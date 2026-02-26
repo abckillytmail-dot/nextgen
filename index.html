@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>What Will the Next Generation Look Like?</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.slide {
+    display: none;
+    padding: 60px;
+    height: 100vh;
+}
+
+.active {
+    display: block;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+p {
+    font-size: 20px;
+    width: 80%;
+    margin: auto;
+    line-height: 1.6;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    margin: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #1e3c72;
+}
+
+button:hover {
+    background-color: #ffd700;
+}
+</style>
+
+<script>
+let currentSlide = 0;
+
+function showSlide(index) {
+    let slides = document.getElementsByClassName("slide");
+    slides[currentSlide].classList.remove("active");
+    currentSlide = index;
+    slides[currentSlide].classList.add("active");
+}
+
+function nextSlide() {
+    let slides = document.getElementsByClassName("slide");
+    slides[currentSlide].classList.remove("active");
+    currentSlide++;
+    if (currentSlide >= slides.length) {
+        currentSlide = slides.length - 1;
+    }
+    slides[currentSlide].classList.add("active");
+}
+
+function previousSlide() {
+    let slides = document.getElementsByClassName("slide");
+    slides[currentSlide].classList.remove("active");
+    currentSlide--;
+    if (currentSlide < 0) {
+        currentSlide = 0;
+    }
+    slides[currentSlide].classList.add("active");
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- Slide 1 -->
+<div class="slide active">
+    <h1>What Will the Next Generation Look Like?</h1>
+    <h2>An Interactive Philosophical Exploration</h2>
+    <p>
+        Today we will not simply predict the future.  
+        We will question it. We will analyze it.  
+        And most importantly — we will reflect on our responsibility in shaping it.
+    </p>
+    <button onclick="nextSlide()">Begin Presentation</button>
+</div>
+
+<!-- INTRODUCTION -->
+<div class="slide">
+    <h2>Introduction: Understanding Generations</h2>
+    <p>
+        Every generation is shaped by three forces: technology, culture, and crisis.  
+        The next generation will not merely inherit our world — they will redesign it.
+        The true philosophical question is not “What will they become?”
+        but rather “What kind of world are we preparing for them?”
+    </p>
+    <button onclick="previousSlide()">Back</button>
+    <button onclick="nextSlide()">Continue</button>
+</div>
+
+<div class="slide">
+    <h2>Activity 1: Reflection</h2>
+    <p>
+        Think for one minute:
+        What defines YOUR generation?
+        Is it technology? Social media? Climate awareness? Globalization?
+    </p>
+    <p>
+        Discuss with a partner or write three defining characteristics.
+    </p>
+    <button onclick="previousSlide()">Back</button>
+    <button onclick="nextSlide()">Continue</button>
+</div>
+
+<!-- MIDDLE PART -->
+<div class="slide">
+    <h2>Part I: Technology and Intelligence</h2>
+    <p>
+        The next generation will grow alongside artificial intelligence.
+        AI will not be a tool — it will be a collaborator.
+        The distinction between human intelligence and machine intelligence
+        may become increasingly blurred.
+    </p>
+    <button onclick="previousSlide()">Back</button>
+    <button onclick="nextSlide()">Continue</button>
+</div>
+
+<div class="slide">
+    <h2>Part II: Identity and Humanity</h2>
+    <p>
+        Identity will become more fluid.
+        National borders, gender roles, and traditional career paths
+        may lose rigidity.
+        The next generation may define themselves less by location
+        and more by values and digital communities.
+    </p>
+    <button onclick="previousSlide()">Back</button>
+    <button onclick="nextSlide()">Continue</button>
+</div>
+
+<div class="slide">
+    <h2>Part III: Ethics and Responsibility</h2>
+    <p>
+        With greater technological power comes greater ethical responsibility.
+        The next generation will face moral questions about AI,
+        genetic engineering, environmental survival,
+        and digital privacy.
+    </p>
+    <p>
+        Their greatest challenge may not be innovation —
+        but wisdom.
+    </p>
+    <button onclick="previousSlide()">Back</button>
+    <button onclick="nextSlide()">Continue</button>
+</div>
+
+<div class="slide">
+    <h2>Activity 2: Future Scenario</h2>
+    <p>
+        Imagine the year 2050.
+        You are advising the next generation.
+        What is the ONE value you would tell them to protect at all costs?
+    </p>
+    <p>
+        Write it down and explain why.
+    </p>
+    <button onclick="previousSlide()">Back</button>
+    <button onclick="nextSlide()">Continue</button>
+</div>
+
+<!-- CONCLUSION -->
+<div class="slide">
+    <h2>Conclusion: The Future Is Not Predicted — It Is Built</h2>
+    <p>
+        The next generation will likely be more technologically integrated,
+        more globally connected, and more ethically challenged than any before.
+    </p>
+    <p>
+        But here is the profound truth:
+        They will be shaped by what we choose to model today.
+        The future is not something that happens to us.
+        It is something we construct — intentionally or carelessly.
+    </p>
+    <button onclick="previousSlide()">Back</button>
+    <button onclick="nextSlide()">Final Thought</button>
+</div>
+
+<div class="slide">
+    <h2>Final Reflection</h2>
+    <p>
+        The question is not:
+        "What will the next generation look like?"
+    </p>
+    <p>
+        The real question is:
+        "What kind of ancestors will we choose to be?"
+    </p>
+    <button onclick="previousSlide()">Back</button>
+</div>
+
+</body>
+</html>
